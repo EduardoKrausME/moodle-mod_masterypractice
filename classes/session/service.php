@@ -37,15 +37,14 @@ final class service {
      * Starts or resumes a learner's session.
      *
      * @param \stdClass $activity Activity.
-     * @param \stdClass $cm Course module.
+     * @param \cm_info|\stdClass $cm Course module.
      * @param int $userid User id.
-     * @param array $responsetimes Client-observed active seconds keyed by slot.
      * @param int|null $now Timestamp.
      * @return \stdClass Session record.
      */
     public static function start(
         \stdClass $activity,
-        \stdClass $cm,
+        \cm_info|\stdClass $cm,
         int $userid,
         ?int $now = null
     ): \stdClass {
@@ -200,15 +199,16 @@ final class service {
      * Finishes a session using native Question Engine response processing.
      *
      * @param \stdClass $activity Activity.
-     * @param \stdClass $cm Course module.
+     * @param \cm_info|\stdClass $cm Course module.
      * @param int $sessionid Session id.
      * @param int $userid User id.
+     * @param array $responsetimes Client-observed active seconds keyed by slot.
      * @param int|null $now Timestamp.
      * @return \stdClass Completed session.
      */
     public static function finish(
         \stdClass $activity,
-        \stdClass $cm,
+        \cm_info|\stdClass $cm,
         int $sessionid,
         int $userid,
         array $responsetimes = [],
