@@ -2,6 +2,13 @@
 
 This changelog documents only the two most recent published GitHub releases. Each entry is based on the changes between its release tag and the immediately preceding published release. Changes made later on `master` are excluded.
 
+## 1.0.4 - 2026-11-29
+
+- Fixed the practice session lifecycle to accept native Moodle `cm_info` objects as well as `stdClass` course module records when starting and finishing sessions (#4).
+- Added session regression tests and a coordinated vulnerability reporting policy.
+
+**Comparison:** [1.0.3...1.0.4](https://github.com/EduardoKrausME/moodle-mod_masterypractice/compare/1.0.3...1.0.4)
+
 ## 1.0.3 - 2026-11-01
 
 - Fixed course-module view event logging in Mastery Practice.
